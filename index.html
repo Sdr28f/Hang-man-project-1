@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hang-Man</title>
+    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="word-display-area">
+        <span class=dash>_</span>
+        <span class=dash>_</span>
+        <span class=dash>_</span>
+        <span class=dash>_</span>
+        <span class=dash>_</span>
+        
+</div>
+<div id="alphabets-container">
+    <button class="guess-button" data-letter="A">A</button>
+</div>
+
+<div id="HangMan-drawing-container">
+    <div class="pole">pole</div>
+    <div class="body-part" id="head"></div>
+    <div class="body-part" id="body"></div>
+    <div class="body-part" id="left-arm"></div>
+    <div class="body-part" id="right-arm"></div>
+    <div class="body-part" id="left-leg"></div>
+    <div class="body-part" id="right-leg"></div>
+    
+   
+</div>
+
+<p id="game-status"></p>
+<button id="reset-btn">Start New Game</button>
+    
+</body>
+</html>
