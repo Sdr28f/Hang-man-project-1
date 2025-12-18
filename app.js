@@ -12,7 +12,7 @@ let attemptHistory = [];
 let visibleWordPattern = [];
 
 //////////////// *** CACHING *** /////////////////////////
-
+const lifeBarTrackerElement = document.getElementById("lives-lost")
 const wordDisplayElement = document.getElementById("word-display-area")
 const alphabetContainerElement = document.getElementById("alphabets-container");
 const hangManDrawingElement = document.getElementById("HangMan-drawing-container")
@@ -21,11 +21,12 @@ const resetBtnElement = document.getElementById("reset-btn")
 
 
 ////////////////** FUNCTIONS **///////////////////////////
-//so i need a function which select a random word from given words in Array.
+//so i need a function which select a random word from given words in Array. (done)
 // i need a function which can tell player if the letter chosen by him is correct or not.
 // i need a function which can update the drawing of hangman
-// i need a function which gives the option of resarting the game.
+// i need a function which gives the option of resarting the game.  (done)
 // i need a function which works when the player clicks on the alphabets and also update the dash if the letter chosen is correct .
+
 
 function gameStartup(){
     incorrectGuesses = 0;
@@ -39,3 +40,15 @@ function gameStartup(){
     visibleWordPattern = hiddenWord.split('').map( letter => '_');
 }
 
+function syncHtmlWithVar(){
+    wordDisplayElement.textContent = visibleWordPattern.join(" ")
+    lifeBarTrackerElement.textContent = incorrectGuesses;
+}
+
+function gameFeedbackMessage(feedback){
+      gameStatusElement.textContent = feedback;
+}
+
+
+    
+  
