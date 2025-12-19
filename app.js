@@ -48,7 +48,22 @@ function syncHtmlWithVar(){
 function gameFeedbackMessage(feedback){
       gameStatusElement.textContent = feedback;
 }
+function checkWinLoss(){
+    let dashComplete = true;
 
+    for(let letter of visibleWordPattern){
+        if(letter === "_"){
+            dashComplete = false;
+        }
+    }
+    if(dashComplete === true){
+            gameFeedbackMessage("you won")
+        }
+
+        else if(incorrectGuesses === 6){
+            gameFeedbackMessage("Game Over!!!")
+        }
+}
 
     
   
